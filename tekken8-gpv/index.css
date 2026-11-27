@@ -1,0 +1,19 @@
+/* GPV Classic Fight Stick edit skin. Artwork is fixed; live inputs are layered over it. */
+.controller.fight-stick, .controller.custom { width:1672px !important; height:941px !important; background: url('assets/background.png') center / 100% 100% no-repeat !important; }
+.controller:is(.fight-stick,.custom) :is(.abxy,.bumpers,.triggers,.arrows) {position:absolute !important; inset:0 !important; width:100% !important; height:100% !important; background:none !important; pointer-events:none;}
+.controller:is(.fight-stick,.custom) :is(.quadrant,.label) {display:none !important;}
+.controller:is(.fight-stick,.custom) :is(.button,.bumper,.trigger-button,.back,.start) {position:absolute !important; display:block !important; float:none !important; right:auto !important; bottom:auto !important; margin:0 !important; padding:0 !important; border:0 !important; border-radius:50% !important; background:transparent !important; opacity:1 !important; transform:none !important; filter:none !important; box-shadow:none !important;}
+.controller:is(.fight-stick,.custom) :is(.button,.bumper,.trigger-button,.back,.start)::before,.controller:is(.fight-stick,.custom) :is(.button,.bumper,.trigger-button,.back,.start)::after {content:none !important;}
+.controller:is(.fight-stick,.custom) :is(.button,.bumper,.trigger-button,.back,.start).pressed {background:radial-gradient(circle,#fff7 0%,#ff3b32aa 45%,#ff1300 95%) !important; box-shadow:0 0 25px 9px #ff2418,inset 0 0 15px #fff !important;}
+.controller:is(.fight-stick,.custom) .button.x {left:700px !important; top:273px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .button.y {left:884px !important; top:222px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .bumper.right {left:1066px !important; top:257px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .bumper.left {left:1245px !important; top:301px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .button.a {left:677px !important; top:468px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .button.b {left:854px !important; top:413px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .trigger-button.right {left:1036px !important; top:446px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .trigger-button.left {left:1208px !important; top:498px !important; width:174px !important; height:174px !important;}
+.controller:is(.fight-stick,.custom) .back {left:292px !important; top:227px !important; width:86px !important; height:86px !important;}
+.controller:is(.fight-stick,.custom) .start {left:295px !important; top:372px !important; width:86px !important; height:86px !important;}
+ .controller:is(.fight-stick,.custom) .fstick {position:absolute !important; left:447px !important; top:424px !important; width:150px !important; height:150px !important; background:url('assets/joystick.png') center/contain no-repeat !important; transform:translate(var(--dx,0px),var(--dy,0px)) !important;}
+.fstick.left {--dx:-42px;} .fstick.right {--dx:42px;} .fstick.up {--dy:-42px;} .fstick.down {--dy:42px;}
